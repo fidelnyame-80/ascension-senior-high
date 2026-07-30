@@ -30,11 +30,8 @@ const navLinks = [
   { label: "Contacts", href: "/contacts/", page: "contacts" },
   {
     label: "Login",
-    href: "#",
-    page: null,
-    dropdown: [
-      { label: "Student Portal", href: "https://agsedu.org/moodle/login/index.php" },
-    ],
+    href: "/student-login/",
+    page: "student-login",
   },
 ];
 
